@@ -1,0 +1,9 @@
+[libraries]
+fastutil = "it.unimi.dsi:fastutil:8.5.16"
+
+junit-bom = "org.junit:junit-bom:5.13.4"
+junit-jupiter.module = "org.junit.jupiter:junit-jupiter"
+junit-launcher.module = "org.junit.platform:junit-platform-launcher"
+
+assertj-bom = "org.assertj:assertj-bom:3.27.4"
+assertj-core.module = "org.assertj:assertj-core"

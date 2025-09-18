@@ -1,0 +1,30 @@
+plugins {
+    id 'java'
+}
+
+group = 'ru.ozon.search'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation(
+        libs.fastutil,
+    )
+
+    testImplementation(
+        platform(libs.junit.bom),
+        libs.junit.jupiter,
+        platform(libs.assertj.bom),
+        libs.assertj.core,
+    )
+    testRuntimeOnly(
+        libs.junit.launcher,
+    )
+}
+
+test {
+    useJUnitPlatform()
+}
